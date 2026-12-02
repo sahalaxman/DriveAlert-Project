@@ -1,0 +1,41 @@
+Timestamp,Event,FatigueScore
+2026-07-05 22:20:44,Drowsiness (eyes closed) - STARTED,0
+2026-07-05 22:20:48,Drowsiness (eyes closed) - ENDED,17
+2026-07-05 22:21:24,Yawn detected - STARTED,0
+2026-07-05 22:21:24,Distraction (head turned/down) - STARTED,0
+2026-07-05 22:21:25,Distraction (head turned/down) - ENDED,6
+2026-07-05 22:21:25,Distraction (head turned/down) - STARTED,9
+2026-07-05 22:21:26,Distraction (head turned/down) - ENDED,9
+2026-07-05 22:21:27,Distraction (head turned/down) - STARTED,12
+2026-07-05 22:21:27,Distraction (head turned/down) - ENDED,12
+2026-07-05 22:21:29,Distraction (head turned/down) - STARTED,18
+2026-07-05 22:21:29,Yawn detected - ENDED,18
+2026-07-05 22:21:29,Distraction (head turned/down) - ENDED,18
+2026-07-05 22:21:34,Distraction (head turned/down) - STARTED,14
+2026-07-05 22:21:38,Distraction (head turned/down) - ENDED,14
+2026-07-09 11:14:42,Distraction (head turned/down)
+2026-07-09 11:14:47,Drowsiness (eyes closed)
+2026-07-09 11:14:52,Distraction (head turned/down)
+2026-07-09 11:14:55,Distraction (head turned/down)
+2026-07-09 11:14:56,Distraction (head turned/down)
+2026-07-09 11:15:02,Distraction (head turned/down)
+2026-07-09 11:15:23,Distraction (head turned/down)
+2026-07-09 11:15:26,Drowsiness (eyes closed)
+2026-07-09 11:15:30,Drowsiness (eyes closed)
+2026-07-09 11:15:32,Drowsiness (eyes closed)
+2026-07-09 11:15:38,Drowsiness (eyes closed)
+2026-07-09 11:15:53,Distraction (head turned/down)
+2026-07-09 11:15:57,Drowsiness (eyes closed)
+2026-07-09 11:16:00,Drowsiness (eyes closed)
+2026-07-09 11:16:09,Drowsiness (eyes closed)
+2026-07-09 11:16:11,Distraction (head turned/down)
+2026-09-09 18:31:02,Distraction (head turned/down)
+2026-09-09 18:31:06,Distraction (head turned/down)
+2026-09-09 18:31:09,Distraction (head turned/down)
+2026-09-09 18:31:15,Drowsiness (eyes closed)
+2026-09-09 18:31:17,Distraction (head turned/down)
+2026-09-09 18:31:20,Drowsiness (eyes closed)
+2026-09-09 18:31:23,Distraction (head turned/down)
+2026-09-09 18:31:37,Distraction (head turned/down)
+2026-09-09 18:31:46,Distraction (head turned/down)
+2026-09-09 18:31:48,Distraction (head turned/down)
